@@ -2,7 +2,7 @@
 
 ## Venue
 
-Universität Köln, [Hauptgebäude (main building)](http://ukoeln.de/KXJZB), Raum 4.011
+Universität zu Köln, [Hauptgebäude](http://ukoeln.de/KXJZB) (main building), Raum 4.011
 
 The venue is kindly provided by [Gioele Barabucci](https://cceh.uni-koeln.de/mitarbeiterinnen/#gbarabucci) of the Cologne Center for eHumanities (CCeH)
 
