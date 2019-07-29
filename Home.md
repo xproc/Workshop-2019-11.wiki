@@ -21,4 +21,5 @@ tbd
 * Erik Siegel (ES)
 * Gerrit Imsieke (GI)
 * Ari Nordström (AN)
+* Geert Bormans (GB)
 * (please add your name here)
