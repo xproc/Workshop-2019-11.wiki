@@ -1,0 +1,23 @@
+# XProc Community Group Meeting in Cologne, Nov. 9+10, 2019
+
+## Venue
+
+Universität Köln, [Hauptgebäude (main building)](http://ukoeln.de/KXJZB), Raum 4.011
+
+The venue is kindly provided by [Gioele Barabucci](https://cceh.uni-koeln.de/mitarbeiterinnen/#gbarabucci) of the Cologne Center for eHumanities (CCeH)
+
+## Schedule
+
+We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we will finish by 15:00 on Nov. 10
+
+## Agenda (preliminary)
+
+tbd
+
+## Attendees
+
+* Achim Berndzen (AB)
+* Norman Walsh (NW)
+* Erik Siegel (ES)
+* Gerrit Imsieke (GI)
+* (please add your name here)
