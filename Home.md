@@ -24,3 +24,15 @@ tbd
 * Geert Bormans (GB)
 * David Maus (DM)
 * (please add your name here) 
+
+## Accommodation
+
+Please make a reservation yourself. Some of us are staying at or around [Hotel Chelsea](https://goo.gl/maps/7DhQLWMg7o2VyzN6A), so please look in the same area in order to facilitate social planning. Options include:
+
+* The Chelsea itself
+* Steigenberger
+* Esplanade
+* Flandrischer Hof
+* Weber
+* Boutique Hotel 026 Köln St. Michael
+* Pension Jansen
