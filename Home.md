@@ -24,7 +24,7 @@ tbd
 * Geert Bormans (GB)
 * David Maus (DM)
 * Christophe Marchand (CM)
-* Matthieu Ricaud
+* Matthieu Ricaud (MR)
 * (please add your name here) 
 
 ## Accommodation
