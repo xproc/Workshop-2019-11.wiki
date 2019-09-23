@@ -23,7 +23,7 @@ tbd
 * Ari Nordström (AN)
 * Geert Bormans (GB)
 * David Maus (DM)
-* Christophe Marchand
+* Christophe Marchand (CM)
 * Matthieu Ricaud
 * (please add your name here) 
 
