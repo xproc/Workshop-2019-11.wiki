@@ -23,6 +23,8 @@ tbd
 * Ari Nordström (AN)
 * Geert Bormans (GB)
 * David Maus (DM)
+* Christophe Marchand
+* Matthieu Ricaud
 * (please add your name here) 
 
 ## Accommodation
