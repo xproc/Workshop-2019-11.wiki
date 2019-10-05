@@ -22,7 +22,7 @@ tbd
 * Gerrit Imsieke (GI)
 * Ari Nordström (AN)
 * Geert Bormans (GB)
-* David Maus (DM)
+* <del>David Maus (DM)</del> (sorry, won't make it)
 * Christophe Marchand (CM)
 * Matthieu Ricaud (MR)
 * (please add your name here) 
