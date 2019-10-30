@@ -12,7 +12,7 @@ We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we wi
 
 ## Agenda (preliminary)
 
-See [here](https://github.com/xproc/Workshop-2019-11/wiki/Agenda-proposal) for proposals. Please add your won.
+See [here](https://github.com/xproc/Workshop-2019-11/wiki/Agenda-proposal) for proposals. Please add your own.
 
 ## Attendees
 
