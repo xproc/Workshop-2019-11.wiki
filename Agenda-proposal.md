@@ -1,0 +1,15 @@
+Use this page to propose items for the agenda (please add your name as well):
+
+Erik:
+* Status and planning of processors and book
+* Go over the remaining issues of the core specification
+  * https://github.com/xproc/3.0-specification/issues
+  * There seem to be some nasty issues left. Let's try to resolve them in such a way we can truly finish before 2020. Assign someone (if not already) and try to set a date for finishing.
+* Go over the issues in the step specification
+  * https://github.com/xproc/3.0-steps/issues
+  * Same comment as above about resolving them in a way that makes finishing before 2020 feasible
+* What about procedures? Do we need to do anything special after we think we're finished?
+* Next? 
+  * Meeting at XML Prague necessary? 
+  * Something for the pre-conference day? 
+  * Talk?
