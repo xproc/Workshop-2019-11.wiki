@@ -25,6 +25,7 @@ See [here](https://github.com/xproc/Workshop-2019-11/wiki/Agenda-proposal) for p
 * <del>David Maus (DM)</del> (sorry, won't make it)
 * Christophe Marchand (CM)
 * Matthieu Ricaud (MR)
+* Martin Kraetke (MK)
 * (please add your name here) 
 
 ## Accommodation
@@ -35,7 +36,7 @@ Please make a reservation yourself. Some of us are staying at or around [Hotel C
 * Steigenberger
 * Esplanade
 * Flandrischer Hof (GI stays here)
-* Weber
+* Weber (MK stays here)
 * Boutique Hotel 026 Köln St. Michael
 * Pension Jansen
 
