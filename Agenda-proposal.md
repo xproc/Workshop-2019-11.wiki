@@ -2,6 +2,7 @@ Use this page to propose items for the agenda (please add your name as well):
 
 Erik:
 * Status and planning of processors and book
+* Error codes... Policy? Naming? There was some confusion about this last week
 * Go over the remaining issues of the core specification
   * https://github.com/xproc/3.0-specification/issues
   * There seem to be some nasty issues left. Let's try to resolve them in such a way we can truly finish before 2020. Assign someone (if not already) and try to set a date for finishing.
