@@ -18,6 +18,8 @@ The venue is provided by Gioele Barabucci and Peter Dängeli of the Cologne Cent
 
 We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we will finish by 15:00 on Nov. 10.
 
+Update 2019-11-08T20:20:00Z: We'll start at 9:30 tomorrow.
+
 ### Informal Get-Together (Friday 20:00)
 
 Everything about this weekend is informal, but this pre-meeting event is even more informal. AB reserved a table at [Brauhaus Pütz](https://brauhauspuetz.de/), Engelbertstr. 67 ([Google Maps shortcut](https://goo.gl/maps/7CVW51CJjZLUdXG17))
