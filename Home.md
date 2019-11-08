@@ -2,36 +2,29 @@
 
 ## Venue
 
-An update from our Host, Gioele Barabucci (2019-11-08):
+An important update: The XProc meeting will take place in a different room:
 
----
-
-Hi all,
-
-an important update: The XProc meeting will take place in a different room:
-
-  Room 4.11, Universitätsstr. 22
+> Cologne Center for eHumanities, Universität zu Köln
+>
+> Room 4.11, Universitätsstr. 22 ([Google Maps shortcut](https://goo.gl/maps/pQ8jf3LAv6r1TX197), coordinates: 50.9263643, 6.9275678)
 
 There will be signs outside and inside the building.
 
 Please note that, regardless of what Google Maps says, Universitätsstr. 22 is the orange building, not the gray/green one.
 
-* Coordinates: 50.9263643, 6.9275678
-* Google Maps: https://goo.gl/maps/pQ8jf3LAv6r1TX197
-
-Sorry for the last-minute change.
-
-While we are at it, here are the coordinates and the Google Maps links for the two restaurants:
-
-* Borsalino (lunch Sat & Sun): Zülpicher Str. 7; 50.929747, 6.9385435; https://goo.gl/maps/Eknno6jVNUR55Qym9
-* Stadtgarten (dinner Sat): Venloer Str. 40; 50.9429413, 6.9353014; https://goo.gl/maps/HPFwwTe4vYNXjMab7
-
----
-
+The venue is provided by Gioele Barabucci and Peter Dängeli of the Cologne Center for eHumanities (CCeH) in collaboration with the [Haller Project](http://hallernet.org/) (an extensive user of XProc).
 
 ## Schedule
 
-We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we will finish by 15:00 on Nov. 10
+We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we will finish by 15:00 on Nov. 10.
+
+### Lunch (Saturday 12:45 and Sunday 12:00)
+
+Restaurant [Borsalino](https://www.restaurant-borsalino.de/): Zülpicher Str. 7. [Google Maps shortcut](https://goo.gl/maps/Eknno6jVNUR55Qym9). Coordinates: 50.929747, 6.9385435.
+
+### Dinner (Saturday 19:30)
+
+Restaurant [Stadtgarten](https://www.stadtgarten.de/restaurant): Venloer Str. 40. [Google Maps shortcut](https://goo.gl/maps/HPFwwTe4vYNXjMab7). Coordinates: 50.9429413, 6.9353014.
 
 ## Agenda (preliminary)
 
