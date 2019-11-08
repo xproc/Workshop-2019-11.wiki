@@ -18,6 +18,10 @@ The venue is provided by Gioele Barabucci and Peter Dängeli of the Cologne Cent
 
 We will probably start at 9:00 or 10:00 on Nov. 9, at 9:00 on Nov. 10, and we will finish by 15:00 on Nov. 10.
 
+### Informal Get-Together (Friday 20:00)
+
+Everything about this weekend is informal, but this pre-meeting event is even more informal. AB reserved a table at [Brauhaus Pütz](https://brauhauspuetz.de/), Engelbertstr. 67 ([Google Maps shortcut](https://goo.gl/maps/7CVW51CJjZLUdXG17))
+
 ### Lunch (Saturday 12:45 and Sunday 12:00)
 
 Restaurant [Borsalino](https://www.restaurant-borsalino.de/): Zülpicher Str. 7. [Google Maps shortcut](https://goo.gl/maps/Eknno6jVNUR55Qym9). Coordinates: 50.929747, 6.9385435.
