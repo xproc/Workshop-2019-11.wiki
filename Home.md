@@ -2,9 +2,32 @@
 
 ## Venue
 
-Universität zu Köln, [Hauptgebäude](http://ukoeln.de/KXJZB) (main building), Raum 4.011
+An update from our Host, Gioele Barabucci (2019-11-08):
 
-The venue is kindly provided by [Gioele Barabucci](https://cceh.uni-koeln.de/mitarbeiterinnen/#gbarabucci) of the Cologne Center for eHumanities (CCeH)
+---
+
+Hi all,
+
+an important update: The XProc meeting will take place in a different room:
+
+  Room 4.11, Universitätsstr. 22
+
+There will be signs outside and inside the building.
+
+Please note that, regardless of what Google Maps says, Universitätsstr. 22 is the orange building, not the gray/green one.
+
+* Coordinates: 50.9263643, 6.9275678
+* Google Maps: https://goo.gl/maps/pQ8jf3LAv6r1TX197
+
+Sorry for the last-minute change.
+
+While we are at it, here are the coordinates and the Google Maps links for the two restaurants:
+
+* Borsalino (lunch Sat & Sun): Zülpicher Str. 7; 50.929747, 6.9385435; https://goo.gl/maps/Eknno6jVNUR55Qym9
+* Stadtgarten (dinner Sat): Venloer Str. 40; 50.9429413, 6.9353014; https://goo.gl/maps/HPFwwTe4vYNXjMab7
+
+---
+
 
 ## Schedule
 
