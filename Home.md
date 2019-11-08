@@ -42,6 +42,8 @@ See [here](https://github.com/xproc/Workshop-2019-11/wiki/Agenda-proposal) for p
 * Christophe Marchand (CM)
 * Matthieu Ricaud (MR)
 * Martin Kraetke (MK)
+* Gioele Barabucci (GB)
+* Peter Dängeli (PD)
 * (please add your name here) 
 
 ## Accommodation
