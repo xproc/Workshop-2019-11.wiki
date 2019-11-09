@@ -45,4 +45,8 @@ https://github.com/xproc/3.0-specification/issues/897
 * Proposal: `base-uri` property is always there. If its empty its value is `()`
 * Rejected. See issue.
 
-## 
+## base-uri-s
+
+https://github.com/xproc/3.0-specification/issues/889
+
+* See issue
