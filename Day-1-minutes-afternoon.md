@@ -83,5 +83,20 @@ https://github.com/xproc/3.0-steps/issues/16
 
 Several issues were deferred, we will not do any work on them on 3.0
 
+## What if finished?
+
+* Format the spec so the W3C will publish (as a report)
+* There is no chance to get it published as a standard 😢 
+* OASIS makes sense. We need 3 corporate members to think this a good idea
+* Let's finish first
+
+## How to proceed
+
+* Publish everything by the end of 2019. Final. 
+* Maybe there's going to be a 3.1 after that if necessary... 😬 
+* No more meetings, not around Prague - probably.
+* We need something on the pre-conference day to, one slot
+  * Norm is going to ask Jirka
+* We'll see who will be there
 
 
