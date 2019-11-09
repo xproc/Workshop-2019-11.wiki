@@ -9,6 +9,9 @@ Erik:
 * Go over the issues in the step specification
   * https://github.com/xproc/3.0-steps/issues
   * Same comment as above about resolving them in a way that makes finishing before 2020 feasible
+* XVRL
+  * Sample file: https://github.com/xproc/xvrl/blob/master/sample/sample1.xml
+  * RNC schema: https://github.com/xproc/xvrl/blob/master/src/main/schema/xvrl.rnc
 * What about procedures? Do we need to do anything special after we think we're finished?
 * Next? 
   * Meeting at XML Prague necessary? 
