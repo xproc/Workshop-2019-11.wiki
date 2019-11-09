@@ -14,3 +14,19 @@ Saturday 20191109
 * Gioele Barabucci (GB)
 * Peter Dängeli (PD)
 
+## Status of things
+
+* NW: Processor hopefully finished by the end of the year, certainly by Prague
+* AB: Currently not working, still working on it
+* ES: Book hopefully finished before Christmas. Publisher will try to get printed copies before Prague. Some reviews are still necessary.
+
+## Error codes
+
+* First put the error code on the wiki page for this https://github.com/xproc/3.0-specification/wiki/Error-Codes, so its reserved
+  * If your PR is not ok, remember to delete it again
+* Code rules:
+  * General errors: D...
+  * Special for one step: C...
+* The description must be clear without context, because the text is taken out in an error overview
+
+ 
