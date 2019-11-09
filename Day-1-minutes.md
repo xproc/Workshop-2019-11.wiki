@@ -100,3 +100,9 @@ https://github.com/xproc/3.0-specification/issues/468
 https://github.com/xproc/3.0-specification/issues/38
 
 * closed
+
+## Planning finishing the core spec
+
+* Try to resolve all open issues before the end of the week (before Friday 20191115) 
+* Final editorial changes might take a little longer because they depend on the others
+* Freeze on new features
