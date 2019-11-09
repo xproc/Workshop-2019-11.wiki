@@ -86,8 +86,17 @@ https://github.com/xproc/3.0-specification/issues/778
 
 https://github.com/xproc/3.0-specification/issues/511
 
+* See issue
 
+## User defined steps
 
+https://github.com/xproc/3.0-specification/issues/468
 
-##
-https://github.com/xproc/3.0-specification/issues/820
+* Every step that is used must be declared, except for steps in the p: namespace
+* Spec must become a bit more explicit about this
+
+## Backwards incompatibilities
+
+https://github.com/xproc/3.0-specification/issues/38
+
+* closed
