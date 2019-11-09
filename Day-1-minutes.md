@@ -36,4 +36,13 @@ https://github.com/xproc/3.0-specification/issues/899
 * Any URI passed to an option is made absolute relative to the base URI of the step In most cases the base URI of the pipeline)
 * This should be mentioned in the option's description
 * Not necessary to mention specific error conditions
+* See existing descriptions for, for instance, p:load
  
+## base-uri property
+
+https://github.com/xproc/3.0-specification/issues/897
+
+* Proposal: `base-uri` property is always there. If its empty its value is `()`
+* Rejected. See issue.
+
+## 
