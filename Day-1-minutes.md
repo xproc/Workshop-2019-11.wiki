@@ -29,4 +29,11 @@ Saturday 20191109
   * Special for one step: C...
 * The description must be clear without context, because the text is taken out in an error overview
 
+## Relative URIs passed to options of steps 
+
+https://github.com/xproc/3.0-specification/issues/899
+
+* Any URI passed to an option is made absolute relative to the base URI of the step In most cases the base URI of the pipeline)
+* This should be mentioned in the option's description
+* Not necessary to mention specific error conditions
  
