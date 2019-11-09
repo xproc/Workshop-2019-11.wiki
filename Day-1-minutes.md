@@ -50,3 +50,44 @@ https://github.com/xproc/3.0-specification/issues/897
 https://github.com/xproc/3.0-specification/issues/889
 
 * See issue
+
+## Map serialization and p:document-properties-document()
+
+https://github.com/xproc/3.0-specification/issues/884
+
+* See issue.
+
+## https://github.com/xproc/3.0-specification/issues/881
+
+* See issue
+
+## Static options
+
+https://github.com/xproc/3.0-specification/issues/868
+
+* Static options have the same scope as step types
+* Shadowing static options is prohibited
+* See issue
+
+## Fixme-s
+
+https://github.com/xproc/3.0-specification/issues/820
+
+* See issue
+* Don't forget the step spec
+
+## Logos
+
+https://github.com/xproc/3.0-specification/issues/778
+
+* Achim is going to upload some images
+
+## Document properties/variables
+
+https://github.com/xproc/3.0-specification/issues/511
+
+
+
+
+##
+https://github.com/xproc/3.0-specification/issues/820
