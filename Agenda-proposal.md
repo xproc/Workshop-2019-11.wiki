@@ -12,7 +12,7 @@ Erik:
 * XVRL
   * Sample file: https://github.com/xproc/xvrl/blob/master/sample/sample1.xml
   * RNC schema: https://github.com/xproc/xvrl/blob/master/src/main/schema/xvrl.rnc
-* Validation Spec snapshot: https://gimsieke.github.io/3.0-steps/validation/head/validation/
+* Validation Spec snapshot: https://gimsieke.github.io/3.0-steps/validation/head/validation/ (supposed to address the required changes to PR https://github.com/xproc/3.0-steps/pull/213 and the issues referenced therein)
 * What about procedures? Do we need to do anything special after we think we're finished?
 * Next? 
   * Meeting at XML Prague necessary? 
