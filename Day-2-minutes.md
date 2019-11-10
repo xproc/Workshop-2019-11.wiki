@@ -2,6 +2,8 @@
 
 ## http request
 
+See also: https://github.com/xproc/Workshop-2019-11/wiki/p:http-request-notes
+
 * Geert and Achim present a proposal for changes in the `p:http-request` step
 * Take some of the information from the `c:request` document to maps?
   * Some people better like creating a `c:request` document
