@@ -31,8 +31,8 @@
      + serialization is not sent
 
 # Results
-   + result port
-   + report port
+   + result port (a map containing the headers of the response)
+   + report port (zero or more documents)
 
 ## For multipart responses
    + The headers for each part go in the document properties
