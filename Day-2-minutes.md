@@ -22,7 +22,7 @@ Decisions:
   * Header information for the separate documents goes into the document-properties of these, as straight properties
 * The same happens on multipart requests
   * The document-properties become the headers
-  * Exception is `base-uri` and `serialization`: this is never send. 
+  * Exceptions are `base-uri` and `serialization`: these are never send. 
   * The `serialization` document property is used to serialize the document in the request
   
 
