@@ -24,8 +24,6 @@
 
 # Input
    + A document or sequence of documents.
-
-## For multipart requests
    + Document properties are sent as headers
      + base-uri is not sent
      + serialization is not sent
