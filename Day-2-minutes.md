@@ -2,8 +2,6 @@
 
 ## http request
 
-See also: https://github.com/xproc/Workshop-2019-11/wiki/p:http-request-notes
-
 * Geert and Achim present a proposal for changes in the `p:http-request` step
 * Take some of the information from the `c:request` document to maps?
   * Some people better like creating a `c:request` document
@@ -27,4 +25,6 @@ Decisions:
   * Exceptions are `base-uri` and `serialization`: these are never send. 
   * The `serialization` document property is used to serialize the document in the request
   
+Final results of discussion on: https://github.com/xproc/Workshop-2019-11/wiki/p:http-request-notes
 
+Geert and Achim will write the spec for this.
