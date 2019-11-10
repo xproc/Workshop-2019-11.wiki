@@ -28,3 +28,12 @@ Decisions:
 Final results of discussion on: https://github.com/xproc/Workshop-2019-11/wiki/p:http-request-notes
 
 Geert and Achim will write the spec for this.
+
+## XVRL
+
+* Work is still being done on this by Gerrit
+* Default report format for the validation steps is `xvrl` or implementation defined? 
+  * Values for this are implementation defined
+  * We decide on:
+    * `svrl` as default for the schematron validation
+    * `xvrl` as default for all the others
