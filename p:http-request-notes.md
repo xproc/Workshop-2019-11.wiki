@@ -9,7 +9,7 @@
     + certificates
   + serialization (map)
   + headers (map)
-  + options
+  + parameters
     + content-type (replaces override-content-type)
     + http-version
     + content-encoding (overrides header)
