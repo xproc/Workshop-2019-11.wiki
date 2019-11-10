@@ -2,7 +2,7 @@
 
 ## http request
 
-* GB and AB present a proposal for changes in the `p:http-request` step
+* Geert and Achim present a proposal for changes in the `p:http-request` step
 * Take some of the information from the `c:request` document to maps?
   * Some people better like creating a `c:request` document
   * But in 3.0 its easy to wrap something around that transforms one approach to the other
