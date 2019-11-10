@@ -12,6 +12,7 @@
   + parameters
     + content-type (replaces override-content-type)
     + http-version
+    + multipart (boolean)
     + content-encoding (overrides header)
     + transfer-encoding
     + permit-expired-ssl-certificate
